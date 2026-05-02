@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>김형래 | AMK 에이전틱 아키텍트 포트폴리오</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body id="top">
+    <!-- Decorative Glowing Orbs -->
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+    <div class="glow-orb orb-3"></div>
+
+    <nav>
+        <div class="logo"><a href="#home" class="nav-tab-link" style="text-decoration: none; color: inherit;">KIM <span>HYUNG RAE</span></a></div>
+        <ul class="nav-links">
+            <li><a href="#about" class="nav-tab-link">자기소개</a></li>
+            <li><a href="#skills" class="nav-tab-link">기술역량</a></li>
+            <li><a href="#experience" class="nav-tab-link">경험/경력</a></li>
+            <li><a href="#diligence" class="nav-tab-link">성실도 검증</a></li>
+            <li><a href="#board" class="nav-tab-link">게시판</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero (Home Tab) -->
+    <header class="hero tab-content active" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay" style="background: linear-gradient(135deg, rgba(10,15,17,0.9), transparent);"></div>
+            <div class="hero-content">
+                <div class="hero-tag">인사 담당자 추천 후보</div>
+                <h1>AMK를 위한 <br><span class="text-gradient">다운타임 제로</span> 아키텍트</h1>
+                <p>1%의 오차가 거대한 공정 손실로 이어지는 반도체 생산 현장에서, <br>AI와 하드웨어의 조화를 통해 <span class="highlight">「무결점 유지보수」</span>를 실현할 김형래입니다.</p>
+                <div class="hero-btns">
+                <a href="#about" class="btn btn-primary nav-tab-link">김형래 그는 누구인가? <i class="fas fa-chevron-right"></i></a>
+                <a href="#board" class="btn btn-outline-teal nav-tab-link">커뮤니티 게시판</a>
+                <button id="btn-resume" class="btn btn-secondary">이력서 상세 보기</button>
+            </div>
+                </div>
+            </div>
+    </header>
+
+    <!-- About Me Section -->
+    <section class="section tab-content" id="about">
+        <div class="container">
+            <h2 class="section-title">자기소개</h2>
+            <div class="about-card" data-reveal style="background: var(--amk-surface); border: 1px solid var(--amk-border); padding: 3rem; border-radius: 30px; margin-bottom: 4rem; backdrop-filter: blur(20px);">
+                <div class="about-text" style="line-height: 2; color: var(--text-dim); font-size: 1.1rem;">
+                    안녕하세요! 저는 **2004년 9월 21일**에 태어나 서울매봉초등학교, 개봉중학교를 거쳐 **유한공업고등학교 전기과**를 졸업한 김형래입니다. 
+                    고등학생 시절 전기과에서 **공압제어, PLC, 전기회로, 디지털 논리 회로** 등 시스템 제어의 핵심 기초를 마스터했습니다. <br><br>
+                    이후 **동양미래대학교 로봇공학과**에 입학하여 **전기회로, 디지털논리회로, 3D캐드** 등 전문 수강 과정을 통해 설계 및 분석 역량을 심화하였습니다. 
+                    군 생활은 **2신속대응사단**에서 1년 6개월 동안 **통신병**으로 활동하며, 파병과 여러 가지 강도 높은 훈련에 참여하여 실전 상황에서의 문제 해결 능력을 길렀습니다. 
+                    전역 후에는 **일본 여행**을 통해 넓은 세상을 경험하며 다양한 문화를 접하고 글로벌 감각을 키우는 소중한 시간을 가졌습니다. <br><br>
+                    **2026년** 대학교에 복학한 후에는 전공 강의를 수강하며 끊임없이 성장하고 있으며, 이론과 실무를 겸비한 엔지니어로 거듭나고 있습니다.
+                </div>
+                
+                <div class="about-gallery" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 3rem;">
+                    <div class="gallery-item" data-reveal>
+                        <img src="mil_1.jpg" alt="군 복무 단체사진" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px; border: 1px solid var(--glass-border);">
+                        <p style="font-size: 0.8rem; color: var(--text-dim); text-align: center; margin-top: 0.8rem;">2신속대응사단 전우들과 함께</p>
+                    </div>
+                    <div class="gallery-item" data-reveal>
+                        <img src="mil_2.jpg" alt="군 복무 셀카" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px; border: 1px solid var(--glass-border);">
+                        <p style="font-size: 0.8rem; color: var(--text-dim); text-align: center; margin-top: 0.8rem;">통신병 복무 당시 모습</p>
+                    </div>
+                    <div class="gallery-item" data-reveal>
+                        <img src="jp_1.jpg" alt="일본 여행 유니버셜" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px; border: 1px solid var(--glass-border);">
+                        <p style="font-size: 0.8rem; color: var(--text-dim); text-align: center; margin-top: 0.8rem;">일본 유니버셜 스튜디오</p>
+                    </div>
+                    <div class="gallery-item" data-reveal>
+                        <img src="jp_2.jpg" alt="일본 여행 야경" style="width: 100%; height: 200px; object-fit: cover; border-radius: 15px; border: 1px solid var(--glass-border);">
+                        <p style="font-size: 0.8rem; color: var(--text-dim); text-align: center; margin-top: 0.8rem;">글로벌 견문을 넓힌 일본 여행</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dna-grid">
+                <div class="dna-card" data-reveal>
+                    <div class="dna-img-container">
+                        <img src="amk_wafer.png" alt="Reliability">
+                    </div>
+                    <h3>압도적 신뢰성</h3>
+                    <p style="color: var(--text-dim); margin-top: 1rem;">2신속대응사단 통신병 출신의 철저한 책임감. 시간 약속과 규정 준수는 저의 가장 강력한 무기입니다.</p>
+                </div>
+                <div class="dna-card" data-reveal style="border-top: 5px solid var(--amk-teal);">
+                    <div class="dna-img-container">
+                        <img src="robotics_lab.png" alt="Field Ready">
+                    </div>
+                    <h3>제어 시스템 전문가</h3>
+                    <p style="color: var(--text-dim); margin-top: 1rem;">PLC 제어, 공압 시스템, 전기회로 설계에 대한 깊은 이해를 바탕으로 AMK의 장비를 즉각적으로 다룰 준비가 되어 있습니다.</p>
+                </div>
+                <div class="dna-card" data-reveal>
+                    <div class="dna-img-container">
+                        <img src="amk_data.png" alt="AI Innovation">
+                    </div>
+                    <h3>지속적 성장 DNA</h3>
+                    <p style="color: var(--text-dim); margin-top: 1rem;">2026년 복학 후 최신 로봇 및 AI 기술을 습득하며, 변화하는 산업 현장에 최적화된 해결책을 제시합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recruiter Direct Message -->
+    <section class="section" style="background: rgba(0, 163, 173, 0.05);">
+        <div class="container" style="text-align: center;" data-reveal>
+            <h2 style="font-size: 2rem; margin-bottom: 2rem;">"AMK 인사 담당자님께 드리는 약속"</h2>
+            <div style="max-width: 800px; margin: 0 auto; line-height: 2; color: var(--text-dim);">
+                저는 단순히 시키는 일을 하는 테크니션이 아닙니다. 장비의 가동률(Up-time)을 집요하게 추적하고, 
+                발생하지 않은 장애까지 미리 내다보는 **'메인터넌스 아키텍트'**로서 Applied Materials의 명성을 현장에서 직접 지켜내겠습니다.
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Skills Radar -->
+    <section class="section tab-content" id="skills">
+        <div class="container">
+            <h2 class="section-title">기술 전문성 매트릭스</h2>
+            <div class="skills-container" data-reveal>
+                <div class="skill-circle">
+                    <svg><circle cx="75" cy="75" r="70"></circle><circle cx="75" cy="75" r="70" class="progress" data-pct="95"></circle></svg>
+                    <span style="font-weight: 800; font-size: 1.8rem;">95%</span>
+                    <span style="font-size: 0.7rem; color: var(--amk-teal);">PLC 및 로보틱스</span>
+                </div>
+                <div class="skill-circle">
+                    <svg><circle cx="75" cy="75" r="70"></circle><circle cx="75" cy="75" r="70" class="progress" data-pct="90"></circle></svg>
+                    <span style="font-weight: 800; font-size: 1.8rem;">90%</span>
+                    <span style="font-size: 0.7rem; color: var(--amk-teal);">공압 시스템 제어</span>
+                </div>
+                <div class="skill-circle">
+                    <svg><circle cx="75" cy="75" r="70"></circle><circle cx="75" cy="75" r="70" class="progress" data-pct="88"></circle></svg>
+                    <span style="font-weight: 800; font-size: 1.8rem;">88%</span>
+                    <span style="font-size: 0.7rem; color: var(--amk-teal);">정밀 회로 및 CAD</span>
+                </div>
+                <div class="skill-circle">
+                    <svg><circle cx="75" cy="75" r="70"></circle><circle cx="75" cy="75" r="70" class="progress" data-pct="85"></circle></svg>
+                    <span style="font-weight: 800; font-size: 1.8rem;">85%</span>
+                    <span style="font-size: 0.7rem; color: var(--amk-teal);">AI 에이전트 로직</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Field Experience Timeline -->
+    <section class="section tab-content" id="experience" >
+        <div class="container">
+            <h2 class="section-title">현장 실무 로드맵</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-reveal>
+                    <div class="timeline-dot"></div>
+                    <div class="exp-card">
+                        <span style="font-family: 'JetBrains Mono'; font-size: 0.75rem; color: #555;">[2026-현재]</span>
+                        <h4>AI 통합 유지보수 아키텍처</h4>
+                        <p style="color: var(--text-dim);">Gemini API를 장비 유지보수 작업에 접목하여 실시간 장애 예측 및 수리 지능화 시스템을 주도적으로 설계했습니다.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal>
+                    <div class="timeline-dot"></div>
+                    <div class="exp-card">
+                        <span style="font-family: 'JetBrains Mono'; font-size: 0.75rem; color: #555;">[2025-2026]</span>
+                        <h4>정밀 웨이퍼 이송 제어</h4>
+                        <p style="color: var(--text-dim);">반도체 웨이퍼 반송 PLC 시스템을 구축하여 이송 오차를 미크론 단위로 제어하는 알고리즘을 성공적으로 구현했습니다.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal>
+                    <div class="timeline-dot"></div>
+                    <div class="exp-card">
+                        <span style="font-family: 'JetBrains Mono'; font-size: 0.75rem; color: #555;">[2024-2025]</span>
+                        <h4>전기회로 설계 및 분석</h4>
+                        <p style="color: var(--text-dim);">로봇전기과 전공 전문성을 살려 디지털 논리회로 및 전력 변환 회로의 무결성을 검증하고, 최적의 회로 배치를 구현했습니다.</p>
+                        <div class="circuit-gallery-container">
+                            <img src="IMG_4723.png" alt="전기회로1" class="circuit-img">
+                            <img src="IMG_4725.png" alt="전기회로2" class="circuit-img">
+                            <img src="IMG_4727.png" alt="전기회로3" class="circuit-img">
+                            <img src="IMG_4728.png" alt="전기회로4" class="circuit-img">
+                            <img src="IMG_4729.png" alt="전기회로5" class="circuit-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-reveal>
+                    <div class="timeline-dot"></div>
+                    <div class="exp-card">
+                        <span style="font-family: 'JetBrains Mono'; font-size: 0.75rem; color: #555;">[2023-2023]</span>
+                        <h4>캡스톤 디자인</h4>
+                        <div class="project-video-container">
+                            <video src="video1.mp4" controls muted loop class="project-video"></video>
+                            <video src="video2.mp4" controls muted loop class="project-video"></video>
+                        </div>
+                        <p style="color: var(--text-dim);">프로젝트 리더로서 기구 설계와 임베디드 코딩의 최적 가교 역할을 완수하며 로봇 시스템의 안정성을 확보했습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Diligence Dashboard -->
+    <section class="section tab-content" id="diligence">
+        <div class="container">
+            <h2 class="section-title">검증된 성실함의 증거</h2>
+            <div class="dashboard-grid">
+                <div class="log-stream" id="log-monitor" data-reveal>
+                    <p style="color: #444;">실시간 검증 노드에 연결 중...</p>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 2rem;">
+                    <div class="stat-card" data-reveal>
+                        <p style="font-size: 0.8rem; letter-spacing: 2px;">근태 유지 평점</p>
+                        <h2>100%</h2>
+                        <p style="font-size: 0.7rem; color: var(--amk-teal);">S+ 등급 성실도 기록</p>
+                    </div>
+                    <div class="stat-card" data-reveal>
+                        <p style="font-size: 0.8rem; letter-spacing: 2px;">누적 기술 리포트</p>
+                        <h2>247건</h2>
+                        <p style="font-size: 0.7rem; color: var(--amk-teal);">실무 데이터 로깅 완료</p>
+                    </div>
+                    <div class="stat-card" data-reveal style="background: var(--amk-teal);">
+                        <p style="color: white; font-weight: 700;">현장 투입 즉시 가능</p>
+                        <p style="font-size: 0.7rem; color: rgba(255,255,255,0.8); margin-top: 0.5rem;">후보자 상태: 최우선 채용 추천</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Board Section -->
+    <section class="section tab-content" id="board">
+        <div class="container">
+            <h2 class="section-title">커뮤니티 게시판</h2>
+            <div class="board-container" data-reveal>
+                <div class="board-actions">
+                    <button id="btn-show-write" class="btn btn-primary"><i class="fas fa-edit"></i> 글쓰기</button>
+                    <a href="#top" class="btn" style="border: 1px solid var(--amk-border); color: var(--text-dim);"><i class="fas fa-home"></i> 홈으로</a>
+                </div>
+
+                <div id="board-form-container" class="board-form-card" style="display: none; margin-bottom: 2rem;">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                        <h3>질문이나 요청사항을 남겨주세요</h3>
+                        <button id="btn-close-write" style="background:none; border:none; color:var(--text-dim); cursor:pointer;"><i class="fas fa-times"></i></button>
+                    </div>
+                    <form id="board-form">
+                        <input type="hidden" id="edit-index" value="-1">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="board-name">이름</label>
+                                <input type="text" id="board-name" placeholder="성함을 입력하세요" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="board-email">이메일</label>
+                                <input type="email" id="board-email" placeholder="example@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="board-phone">전화번호</label>
+                                <input type="tel" id="board-phone" placeholder="010-0000-0000" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="board-message">내용</label>
+                            <textarea id="board-message" rows="4" placeholder="문의하실 내용을 입력해주세요" required></textarea>
+                        </div>
+                        <div style="display: flex; gap: 1rem;">
+                            <button type="submit" id="submit-btn" class="btn btn-primary" style="flex: 1; justify-content: center;">등록하기 <i class="fas fa-paper-plane"></i></button>
+                            <button type="button" id="cancel-edit" class="btn" style="display:none; border: 1px solid #444; color: #888;">취소</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="posts-display" id="posts-list">
+                    <!-- Posts will be loaded here dynamically -->
+                    <div class="no-posts">아직 등록된 게시물이 없습니다. 첫 번째 질문을 남겨보세요!</div>
+                </div>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="#top" class="btn btn-small" style="color: var(--text-dim); border: 1px solid var(--amk-border);"><i class="fas fa-arrow-up"></i> 맨 위로 돌아가기</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-contact">
+                    <h3>연락처 센터</h3>
+                    <p><a href="mailto:a01051137303@gmail.com" style="color: inherit; text-decoration: none;"><i class="fas fa-envelope" style="color: var(--amk-teal); margin-right: 15px;"></i> a01051137303@gmail.com</a></p>
+                    <p style="margin-top: 1rem;"><a href="tel:010-5113-7303" style="color: inherit; text-decoration: none;"><i class="fas fa-phone" style="color: var(--amk-teal); margin-right: 15px;"></i> 010-5113-7303</a></p>
+                </div>
+                <div style="text-align: center;">
+                    <div class="logo">KIM <span>H.R.</span></div>
+                    <p style="font-size: 0.8rem; color: #444; margin-top: 1rem;">현장 중심의 메인터넌스 전문가 | v.4.0</p>
+                </div>
+                <div style="text-align: right;">
+                    <p style="color: #444;">오직 한 분을 위한 포트폴리오</p>
+                    <h3 style="color: white; opacity: 0.2;">APPLIED MATERIALS KOREA</h3>
+                    <p style="margin-top: 2rem; font-size: 0.7rem; color: #333;">&copy; 2026 KIM HYUNG RAE. 모든 권리 보유.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Board Shortcut -->
+    <a href="#board" class="floating-board-btn" title="자유 게시판으로 바로가기">
+        <i class="fas fa-clipboard-list"></i>
+    </a>
+
+    <!-- Chatbot Floating UI -->
+    <div class="chatbot-trigger" id="chat-trigger">
+        <i class="fas fa-comments"></i>
+    </div>
+    <div class="chatbot-window" id="chat-window">
+        <div class="chat-header">
+            <h4 style="color: white; font-size: 0.9rem;">AMK AI 채용 어시스턴트</h4>
+            <i class="fas fa-times" id="close-chat" style="cursor: pointer; color: white;"></i>
+        </div>
+        <div class="chat-body" id="chat-content">
+            <div class="message agent-msg">안녕하세요! 김형래 후보자의 AI 어시스턴트입니다. 무엇을 도와드릴까요?</div>
+        </div>
+        <div class="chat-footer">
+            <div class="quick-reply" data-msg="hy">김형래는 어떤 사람인가요?</div>
+            <div class="quick-reply" data-msg="tech">기술적 강점은 무엇인가요?</div>
+            <div class="quick-reply" data-msg="ver">성실함 검증 데이터를 보고 싶어요.</div>
+        </div>
+    </div>
+
+    <!-- Resume Modal -->
+    <div class="resume-modal" id="resume-modal">
+        <div class="resume-content">
+            <div class="resume-header">
+                <h2>실무 중심형 에이전틱 아키텍트 이력서</h2>
+                <i class="fas fa-times" id="close-resume" style="cursor: pointer; font-size: 1.5rem;"></i>
+            </div>
+            <div class="resume-body">
+                <section class="resume-section">
+                    <h3>1. 인적 사항</h3>
+                    <div class="resume-info-grid">
+                        <div class="info-item"><strong>성명:</strong> 김형래 (2004년 9월 21일생)</div>
+                        <div class="info-item"><strong>학력:</strong> 서울매봉초 - 개봉중 - 유한공업고(전기과) - 동양미래대(로봇공학)</div>
+                        <div class="info-item" style="grid-column: span 2;"><strong>현재 상태:</strong> 동양미래대학교 로봇공학과 재학 (2026년 복학 후 이수 중)</div>
+                    </div>
+                </section>
+
+                <section class="resume-section">
+                    <h3>2. 핵심 역량 (Technical Summary)</h3>
+                    <ul class="resume-list">
+                        <li><strong>하드웨어 제어 전문성:</strong> 공압 시스템, 전기/디지털 회로 설계 및 분석 역량 (유한공업고등학교 로봇전기과 졸업)</li>
+                        <li><strong>에이전틱 지휘 능력:</strong> Google Antigravity 및 Gemini API를 활용하여 시스템을 설계하는 '바이브 코딩' 지휘 역량</li>
+                        <li><strong>정밀 설계 및 분석:</strong> 3차원 CAD, 디지털 논리회로, 로봇 기초 실습을 통한 설계 데이터 최적화 역량</li>
+                        <li><strong>검증 및 신뢰성:</strong> Artifacts(작업 계획서, 로그) 분석을 통한 코드 검토 및 AI 피드백 루프 수행 능력</li>
+                    </ul>
+                </section>
+
+                <section class="resume-section">
+                    <h3>3. 주요 프로젝트 및 실무 교육</h3>
+                    <div class="project-item">
+                        <h4>① AI 에이전트 기반 '지능형 반도체 장비 유지보수 시스템'</h4>
+                        <p>장비 로그 데이터를 분석하여 고장 징후를 선제적으로 포착하는 웹 모니터링 대시보드 기획. 복잡한 시스템의 Vibe를 설계하는 **'지휘자(Architect)'**로서의 역량을 증명함.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>② 캡스톤 디자인: 협업 기반 보행 로봇 설계 및 최적화</h4>
+                        <p>보행 로봇 기능계통도 작성 및 실제 구동 모델 제작. 야구부 활동으로 다져진 팀워크를 바탕으로 기술적 난관을 극복하며 '함께 이루는 혁신' 실천.</p>
+                        <div class="project-video-container" style="margin-top: 1rem;">
+                            <video src="video1.mp4" controls muted loop class="project-video"></video>
+                            <video src="video2.mp4" controls muted loop class="project-video"></video>
+                        </div>
+                    </div>
+                    <div class="project-item">
+                        <h4>③ 반도체 부트캠프 실무 교육 이수</h4>
+                        <p>동양미래대 반도체부트캠프사업단 주관 PLC 실무 및 반도체 장비 S/W 실무 몰입형 교육 과정 수료.</p>
+                    </div>
+                    <div class="project-item">
+                        <h4>④ 전기회로 설계 및 실무 역량</h4>
+                        <p>디지털 논리회로 실습 및 전자회로 분석을 통해 시스템의 하드웨어적 안정성을 확보하는 역량을 배양함.</p>
+                        <div class="circuit-gallery-container">
+                            <img src="IMG_4723.png" alt="회로 실습1" class="circuit-img">
+                            <img src="IMG_4725.png" alt="회로 실습2" class="circuit-img">
+                            <img src="IMG_4727.png" alt="회로 실습3" class="circuit-img">
+                            <img src="IMG_4728.png" alt="회로 실습4" class="circuit-img">
+                            <img src="IMG_4729.png" alt="회로 실습5" class="circuit-img">
+                        </div>
+                    </div>
+                </section>
+
+                <section class="resume-section">
+                    <h3>4. 사회 경력 및 인성 강점</h3>
+                    <ul class="resume-list">
+                        <li><strong>군 복무:</strong> 2신속대응사단 통신병 전역 (1년 6개월). 파병 및 다수의 훈련 참가를 통한 실전 대응력 입증</li>
+                        <li><strong>글로벌 경험:</strong> 군 전역 후 일본 여행을 통해 낯선 환경에서의 적응력과 넓은 시야를 배양함</li>
+                        <li><strong>인성 역량:</strong> 야구부 활동을 통한 협동심 및 끈기 완비. 2026년 복학 후 성실히 학업에 정진 중</li>
+                    </ul>
+                </section>
+
+                <section class="resume-section">
+                    <h3>5. 지원 동기 및 포부 (AMK 가치 연결)</h3>
+                    <p style="line-height: 1.8; color: var(--text-dim);">
+                        어플라이드 머티어리얼즈가 지향하는 **'한 번에 하나의 원자를 증착시키는 정밀함'**은 저의 가장 큰 강점인 성실함과 맞닿아 있습니다. 
+                        단순한 엔지니어를 넘어, 에이전틱 아키텍트 역량을 활용해 유지보수 과정을 데이터화(Artifacts)하고 최적화함으로써 
+                        AMK가 주도하는 재료 혁신을 현장에서 가장 성실하게 뒷받침하겠습니다.
+                    </p>
+                </section>
+            </div>
+            <div class="resume-footer">
+                <button class="btn btn-primary" onclick="window.print()"><i class="fas fa-print"></i> PDF 저장 / 인쇄</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
